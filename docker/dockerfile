@@ -25,7 +25,7 @@ RUN apk add --no-cache ca-certificates curl unzip xz \
     && tar xf /tmp/opengfx/opengfx-*.tar -C /out/openttd/baseset --strip-components=1
 
 # ---- Final image (linuxserver base with s6-overlay) ----
-FROM ghcr.io/linuxserver/baseimage-ubuntu:${LSIO_VERSION}@sha256:8cb4fc6cc689464cd3a5c9af009a55e39f36e003b5ca37387acda491edf8738b
+FROM ghcr.io/linuxserver/baseimage-ubuntu:${LSIO_VERSION}@sha256:7b76129bb3690e606fcf3ad3113a66b41d54e3d012123e544885f3a28d9f2541
 
 ARG OPENTTD_VERSION
 
