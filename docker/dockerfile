@@ -4,7 +4,7 @@
 # noble is a floating tag. The digest changes when linuxserver republishes it.
 ARG LSIO_VERSION="noble"
 # renovate: datasource=github-releases depName=OpenTTD/OpenTTD
-ARG OPENTTD_VERSION="15.3"
+ARG OPENTTD_VERSION="16.0"
 # renovate: datasource=github-releases depName=OpenTTD/OpenGFX
 ARG OPENGFX_VERSION="8.0"
 
